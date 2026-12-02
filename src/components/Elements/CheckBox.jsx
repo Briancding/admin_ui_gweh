@@ -9,7 +9,7 @@ const { label, id, ...rest  } = props;
                 id={id}
                 {...rest}
               />
-              <label htmlFor={id} className="pl-4 text-sm text-gray-01">
+                <label htmlFor={id} className="text-sm text-gray-01 ml-6">
                 {label}
               </label>
     </div>
